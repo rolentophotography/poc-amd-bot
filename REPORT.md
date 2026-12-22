@@ -1,6 +1,6 @@
 # POC/AMD Strategy Report
 
-Last updated: 2026-12-19 00:04 UTC
+Last updated: 2026-12-22 02:31 UTC
 
 ```
 
